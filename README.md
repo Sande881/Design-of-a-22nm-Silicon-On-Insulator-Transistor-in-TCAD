@@ -97,14 +97,16 @@ With our base parameters established, we now scale down the gate length to 22 nm
 - $$\frac{I_on}{I_off}$$ = 6.1196619 x 10<sup>8<sup>
 - Threshold Voltage(V<sub>th</sub>) at Linear Bias = 0.473671  V
 - Threshold Voltage(V<sub>th</sub>) at Saturation Bias = 0.422428 V
-- Subthreshold Swing (SS) = $$\frac{\Delta V_G}{\Delta \log_{10}(I_D)}$$ = 64.4694 mV/dec
+- Subthreshold Swing (SS) = $$\frac{-\Delta V_G}{\Delta \log_{10}(I_D)}$$ = 64.4694 mV/dec
 - Drain-Induced Barrier Lowering (DIBL) = 56.9362 mV/V
 
 
 ### Key Decisions & Changes
--  Due to the heavily N<sup>+</sup> doped drain situated directly next to the conducting channel's interface, application of voltage across this microscopic interface creates a massive, concentrated electric field that punches straight through to the source. We add Light-Doped Drains to create a doping gradient that forces the drain bias to drop gradually across this slightly resistive region rather than instantly at the channel boundary. This lowers the maximum electric field (E = $$\frac{\Delta V}{\Delta x}$$) and limits how far the drain's depletion region can penetrate the channel.
-- Added Dielectric sidewalls
-- Put high-k dielectric Hafnium Oxide (HfO2) for Gate Oxide
+-  Due to the heavily N<sup>+</sup> doped drain situated directly next to the conducting channel's interface, application of voltage across this microscopic interface creates a massive, concentrated electric field that punches straight through to the source. We add Light-Doped Drains (LDDs) to create a doping gradient that forces the drain bias to drop gradually across this slightly resistive region rather than instantly at the channel boundary. This lowers the maximum electric field (E = $$\frac{\Delta V}{\Delta x}$$) and limits how far the drain's depletion region can penetrate the channel.
+  
+- We also add Dielectric side-wall spacers. These oxide spacers act as a physical mask during the deep source/drain ion implantation. They ensure the deep, highly conductive drain is physically offset from the gate edge by exactly 5 nm, leaving room for the LDDs underneath.
+
+- A high-k dielectric Hafnium Oxide (HfO2) is added as the Gate Oxide, this is used to maximize gate-to-channel electrostatic capacitance C<sub>ox</sub> while keeping the gate dielectric physically thick enough to block quantum tunneling leakage.
 
 
   
