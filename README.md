@@ -106,10 +106,6 @@ With our base parameters established, we now scale down the gate length to 22 nm
 - Added Dielectric sidewalls
 - Put high-k dielectric Hafnium Oxide (HfO2) for Gate Oxide
 
-### Issues & Solutions
-- **Issue:** *Describe the problem.*
-  - **Solution:** *Describe how it was solved.*
-
 
 
   
