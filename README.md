@@ -25,7 +25,7 @@ This project aims to:
 
 ## 2. Requirements
 ### 2.1 Softwares & Tools
-- Silvaco TCAD (Victory TCAD)
+- Silvaco TCAD (Victory TCAD) (Hosted on nanoHUG.org)
 
 ### 2.2 Constraints & Challenges
 - Ensuring that the device characterizes as intended, working as per the required calculations.
@@ -50,11 +50,6 @@ We start by launching Victory TCAD Lab via nanoHUB, and run a script for a refer
 
 * Log I<sub>d</sub>-V<sub>g</sub> Plot:
 <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/f31d7fbe-0254-4716-90d7-6794c4f2e781" />
-
-* Low and High Drain Bias Log I<sub>d</sub>-V<sub>g</sub> Plot:
-
-<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/9f39817b-eda7-4f55-96b8-aee80bca0065" />
-
 
 
 #### Parameters:
@@ -84,28 +79,32 @@ With our base parameters established, we now scale down the gate length to 22 nm
 <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/bf4a9d02-a9d3-4235-a914-5d04ec2efecf" />
 
 
-* Low and High Drain Bias Log I<sub>d</sub>-V<sub>g</sub> Plot:
+* Low Drain Bias Log I<sub>d</sub>-V<sub>g</sub> Plot:
+
+<img width="1152" height="802" alt="image" src="https://github.com/user-attachments/assets/6b93aae1-8cb8-4959-831e-2f012c590ba0" />
+
+* High Drain Bias Log I<sub>d</sub>-V<sub>g</sub> Plot:
+
+<img width="1141" height="802" alt="image" src="https://github.com/user-attachments/assets/50556a54-b8a0-4d6d-93c4-a2e577cffa91" />
+
+
+
 
 #### Parameters:
 
 - I<sub>on</sub> = 5.22214 x 10<sup>-4</sup> A 
 - I<sub>off</sub> = 8.53338 x 10<sup>-13</sup> A
 - $$\frac{I_on}{I_off}$$ = 6.1196619 x 10<sup>8<sup>
-- Threshold Voltage(V<sub>th</sub>) at Linear Bias =  V
-- Threshold Voltage(V<sub>th</sub>) at Saturation Bias =  V
-- Subthreshold Swing (SS) = $$\frac{\Delta V_G}{\Delta \log_{10}(I_D)}$$ =  mV/dec
-- Drain-Induced Barrier Lowering (DIBL) =  mV/V
-
-
-
-### Comparison of 3 nm vs 5 nm body thickness :
+- Threshold Voltage(V<sub>th</sub>) at Linear Bias = 0.473671  V
+- Threshold Voltage(V<sub>th</sub>) at Saturation Bias = 0.422428 V
+- Subthreshold Swing (SS) = $$\frac{\Delta V_G}{\Delta \log_{10}(I_D)}$$ = 64.4694 mV/dec
+- Drain-Induced Barrier Lowering (DIBL) = 56.9362 mV/V
 
 
 ### Key Decisions & Changes
 - Added Light-Doped Drain
 - Added Dielectric sidewalls
 - Put high-k dielectric Hafnium Oxide (HfO2) for Gate Oxide
-
 
 
   
