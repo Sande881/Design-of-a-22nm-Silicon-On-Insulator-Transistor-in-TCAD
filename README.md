@@ -102,7 +102,7 @@ With our base parameters established, we now scale down the gate length to 22 nm
 
 
 ### Key Decisions & Changes
-- Added Light-Doped Drain
+-  Due to the heavily N<sup>+</sup> doped drain situated directly next to the conducting channel's interface, application of voltage across this microscopic interface creates a massive, concentrated electric field that punches straight through to the source. We add Light-Doped Drains to create a doping gradient that forces the drain bias to drop gradually across this slightly resistive region rather than instantly at the channel boundary. This lowers the maximum electric field (E = $$\frac{\Delta V}{\Delta x}$$) and limits how far the drain's depletion region can penetrate the channel.
 - Added Dielectric sidewalls
 - Put high-k dielectric Hafnium Oxide (HfO2) for Gate Oxide
 
